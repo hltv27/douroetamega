@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Convento de Avessadas / Santuário do Menino Jesus de Praga</name>
+      <Point>
+        <coordinates>-8.177490199999966,41.16180869999999</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

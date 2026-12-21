@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Miradouro dos Dízimos</name>
+      <Point>
+        <coordinates>-7.943769553407719,41.13112379822886</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

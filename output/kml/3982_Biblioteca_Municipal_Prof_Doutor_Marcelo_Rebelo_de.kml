@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Biblioteca Municipal Prof. Doutor Marcelo Rebelo de Sousa</name>
+      <Point>
+        <coordinates>-8.002384699999993,41.3914394</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Ecopista da Linha do Tâmega - Amarante</name>
+      <Point>
+        <coordinates>-8.082881083948678,41.27385290160096</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

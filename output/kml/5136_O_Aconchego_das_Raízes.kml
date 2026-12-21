@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>O Aconchego das Raízes</name>
+      <Point>
+        <coordinates>-8.040131,41.150886</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

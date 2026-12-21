@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa das Feitorias</name>
+      <Point>
+        <coordinates>-7.91692,41.15569</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

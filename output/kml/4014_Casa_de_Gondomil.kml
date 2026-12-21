@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa de Gondomil</name>
+      <Point>
+        <coordinates>-8.248505597553276,41.06986928762986</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

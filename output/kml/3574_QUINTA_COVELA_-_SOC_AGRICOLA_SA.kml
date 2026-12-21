@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>QUINTA COVELA - SOC AGRICOLA SA         </name>
+      <Point>
+        <coordinates>-7.982697,41.121078</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

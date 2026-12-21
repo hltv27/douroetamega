@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Aldeia do Tâmega</name>
+      <Point>
+        <coordinates>-8.1063973903656,41.248716992604464</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

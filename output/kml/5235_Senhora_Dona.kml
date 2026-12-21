@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Senhora Dona</name>
+      <Point>
+        <coordinates>-8.014429807662964,41.2961994542798</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja Paroquial de Borba de Montanha / Igreja de Santa Maria</name>
+      <Point>
+        <coordinates>-8.091498397360851,41.38547957780868</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

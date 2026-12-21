@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Mosteiro de Vila Boa do Bispo</name>
+      <Point>
+        <coordinates>-8.22075605392456,41.13042747595703</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

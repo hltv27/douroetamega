@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa da Eira</name>
+      <Point>
+        <coordinates>-8.060778379440308,41.129675928286716</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Estela de Vila Boa</name>
+      <Point>
+        <coordinates>-8.087443315483142,41.42370759063949</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

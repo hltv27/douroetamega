@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa do Fontão</name>
+      <Point>
+        <coordinates>-8.060773015022278,41.27274073380757</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

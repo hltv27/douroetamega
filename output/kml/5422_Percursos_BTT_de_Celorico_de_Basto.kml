@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Percursos BTT de Celorico de Basto</name>
+      <Point>
+        <coordinates>-8.000056609331295,41.3840915692062</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

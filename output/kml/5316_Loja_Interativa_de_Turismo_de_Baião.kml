@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Loja Interativa de Turismo de Baião</name>
+      <Point>
+        <coordinates>-8.03473748266697,41.16174161273818</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

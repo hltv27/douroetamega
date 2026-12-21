@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Parque Urbano</name>
+      <Point>
+        <coordinates>-7.963821887969971,41.10675363104461</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

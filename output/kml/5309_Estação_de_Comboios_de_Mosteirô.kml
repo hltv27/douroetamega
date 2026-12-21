@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Estação de Comboios de Mosteirô</name>
+      <Point>
+        <coordinates>-8.06912675499916,41.094616364471314</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

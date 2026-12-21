@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Pelourinho do Castelo / Pelourinho de Arnóia</name>
+      <Point>
+        <coordinates>-8.054358378182997,41.36387757792723</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

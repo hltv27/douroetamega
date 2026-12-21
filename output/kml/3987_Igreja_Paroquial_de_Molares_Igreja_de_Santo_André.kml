@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja Paroquial de Molares / Igreja de Santo André</name>
+      <Point>
+        <coordinates>-7.9939798730468965,41.415002383993176</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

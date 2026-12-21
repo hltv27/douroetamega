@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Auditório Municipal de Baião</name>
+      <Point>
+        <coordinates>-8.0395490996832,41.15912453465862</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

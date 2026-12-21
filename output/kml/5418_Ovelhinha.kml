@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Ovelhinha</name>
+      <Point>
+        <coordinates>-8.03061182538113,41.2497579794763</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

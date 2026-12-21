@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Quinta da Bouça Fruta Bio</name>
+      <Point>
+        <coordinates>-7.993176475047221,41.44364760496593</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

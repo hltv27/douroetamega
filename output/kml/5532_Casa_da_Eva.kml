@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa da Eva</name>
+      <Point>
+        <coordinates>-7.878545199999999,41.1332447</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

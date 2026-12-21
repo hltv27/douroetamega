@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa do Passarinho</name>
+      <Point>
+        <coordinates>-7.9045606,41.1090539</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

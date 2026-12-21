@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Estação de Mondim de Basto - Ecopista do Tâmega</name>
+      <Point>
+        <coordinates>-7.9684769000000415,41.4119499</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

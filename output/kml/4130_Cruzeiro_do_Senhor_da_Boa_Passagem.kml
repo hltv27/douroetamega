@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Cruzeiro do Senhor da Boa Passagem</name>
+      <Point>
+        <coordinates>-8.161456671296946,41.192322069924785</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Conjunto constituído pela Igreja e Mosteiro de Ancede, Quinta do Mosteiro e Capela do Bom Despacho </name>
+      <Point>
+        <coordinates>-8.05698662032728,41.10215764239174</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

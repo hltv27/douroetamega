@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Pelourinho da Teixeira</name>
+      <Point>
+        <coordinates>-7.92293867605747,41.191171061889726</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

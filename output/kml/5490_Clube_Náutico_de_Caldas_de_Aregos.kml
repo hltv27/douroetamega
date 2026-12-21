@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Clube Náutico de Caldas de Aregos</name>
+      <Point>
+        <coordinates>-8.011772634920407,41.10231142169421</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

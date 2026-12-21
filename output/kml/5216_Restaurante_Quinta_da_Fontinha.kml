@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante Quinta da Fontinha</name>
+      <Point>
+        <coordinates>-8.080016523599625,41.392947189868984</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

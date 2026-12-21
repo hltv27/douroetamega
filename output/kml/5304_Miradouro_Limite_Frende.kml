@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Miradouro Limite Frende</name>
+      <Point>
+        <coordinates>-7.91190000000006,41.1241797</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

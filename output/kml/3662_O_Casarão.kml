@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>O Casarão</name>
+      <Point>
+        <coordinates>-7.949713468551636,41.14110983550996</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

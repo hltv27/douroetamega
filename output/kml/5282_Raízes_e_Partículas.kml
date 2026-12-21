@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Raízes e Partículas</name>
+      <Point>
+        <coordinates>-8.092638208976041,41.11524376840602</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

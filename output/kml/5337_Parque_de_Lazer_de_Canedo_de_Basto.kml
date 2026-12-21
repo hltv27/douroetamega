@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Parque de Lazer de Canedo de Basto</name>
+      <Point>
+        <coordinates>-7.9392917000000125,41.4439383</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

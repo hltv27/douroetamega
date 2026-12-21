@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante Alojamento A Casa do Almocreve</name>
+      <Point>
+        <coordinates>-8.042127,41.123335</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

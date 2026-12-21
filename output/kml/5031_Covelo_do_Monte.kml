@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Covelo do Monte</name>
+      <Point>
+        <coordinates>-7.951769,41.300089</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

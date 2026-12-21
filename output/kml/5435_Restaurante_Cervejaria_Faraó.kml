@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante Cervejaria Faraó</name>
+      <Point>
+        <coordinates>-8.144640400000071,41.1893908</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

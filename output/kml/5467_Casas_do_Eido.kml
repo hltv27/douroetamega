@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casas do Eido</name>
+      <Point>
+        <coordinates>-8.006588400000055,41.4199879</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

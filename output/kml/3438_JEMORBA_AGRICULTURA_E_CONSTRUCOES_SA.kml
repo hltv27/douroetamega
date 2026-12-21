@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>JEMORBA AGRICULTURA E CONSTRUCOES SA    </name>
+      <Point>
+        <coordinates>-8.165812,41.280706</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

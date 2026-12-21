@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Celeiro de Caldas de Aregos</name>
+      <Point>
+        <coordinates>-8.012477968367355,41.10094974873901</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

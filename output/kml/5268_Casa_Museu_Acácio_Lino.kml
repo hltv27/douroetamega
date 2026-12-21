@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa Museu Acácio Lino</name>
+      <Point>
+        <coordinates>-8.182320848409972,41.26974151687003</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

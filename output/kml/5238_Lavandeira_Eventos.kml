@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Lavandeira, Eventos</name>
+      <Point>
+        <coordinates>-8.063588999999979,41.1081836</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

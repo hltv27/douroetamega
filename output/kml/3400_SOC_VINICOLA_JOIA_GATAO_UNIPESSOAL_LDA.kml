@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>SOC VINICOLA JOIA GATAO UNIPESSOAL LDA  </name>
+      <Point>
+        <coordinates>-8.0573,41.295693</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

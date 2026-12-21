@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>A Quelha</name>
+      <Point>
+        <coordinates>-8.074634671211243,41.268464892304145</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

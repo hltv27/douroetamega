@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Biblioteca Municipal Albano Sardoeira</name>
+      <Point>
+        <coordinates>-8.079439285556305,41.2694047385716</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

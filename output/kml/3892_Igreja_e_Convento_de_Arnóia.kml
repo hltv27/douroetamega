@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja e Convento de Arnóia</name>
+      <Point>
+        <coordinates>-8.01525498225601,41.37381889563942</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

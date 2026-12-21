@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Nova Vila</name>
+      <Point>
+        <coordinates>-8.00380199999995,41.3921025</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

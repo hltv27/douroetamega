@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Pensão Borges</name>
+      <Point>
+        <coordinates>-8.03574800491333,41.160724645001984</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

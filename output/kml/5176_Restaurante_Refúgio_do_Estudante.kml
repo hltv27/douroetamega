@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante Refúgio do Estudante</name>
+      <Point>
+        <coordinates>-8.031134605407715,41.16190797028507</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

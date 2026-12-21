@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa dos Becos</name>
+      <Point>
+        <coordinates>-8.113971948623657,41.12301263724748</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

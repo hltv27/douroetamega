@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Quinta de Santa Cristina</name>
+      <Point>
+        <coordinates>-8.002924000000007,41.406268</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

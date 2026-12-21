@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja de São Martinho de Soalhães </name>
+      <Point>
+        <coordinates>-8.096612400000026,41.1605024</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Tasquinha do Fumo</name>
+      <Point>
+        <coordinates>-8.05687039999998,41.17570020000001</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

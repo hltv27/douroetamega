@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Piscina de Celorico de Basto</name>
+      <Point>
+        <coordinates>-8.000760300000024,41.3909705</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

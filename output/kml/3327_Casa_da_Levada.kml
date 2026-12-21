@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa da Levada</name>
+      <Point>
+        <coordinates>-8.00469380796926,41.215495078204164</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

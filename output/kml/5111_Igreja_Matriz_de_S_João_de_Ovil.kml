@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name> Igreja Matriz de S. João de Ovil</name>
+      <Point>
+        <coordinates>-8.014725359324189,41.18156207205239</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

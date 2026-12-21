@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Quinta do Formigal</name>
+      <Point>
+        <coordinates>-7.876637750356363,41.13413901725295</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

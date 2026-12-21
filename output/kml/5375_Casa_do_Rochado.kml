@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa do Rochado</name>
+      <Point>
+        <coordinates>-8.044958710670471,41.27249479483381</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

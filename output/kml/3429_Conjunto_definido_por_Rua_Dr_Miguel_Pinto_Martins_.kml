@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Conjunto definido por: Rua Dr. Miguel Pinto Martins, Rua Teixeira de Vasconcelos, Rua 5 de Outubro (parte Nascente), Praça da República, Largo São Gonçalo, Alameda Teixeira de Pascoais, Rua 31 de Janeiro, Largo Conselheiro A. Cândido / Amarante</name>
+      <Point>
+        <coordinates>-8.063544,41.270072</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

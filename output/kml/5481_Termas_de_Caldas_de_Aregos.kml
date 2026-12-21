@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Termas de Caldas de Aregos</name>
+      <Point>
+        <coordinates>-8.010012399999999,41.10236949999999</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

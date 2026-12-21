@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Stay to Talk – Instituto de Imersão Cultural</name>
+      <Point>
+        <coordinates>-8.174861423282255,41.251418089228515</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

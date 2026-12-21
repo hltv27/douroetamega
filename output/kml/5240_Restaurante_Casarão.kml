@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante Casarão</name>
+      <Point>
+        <coordinates>-7.949712200000022,41.1411052</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

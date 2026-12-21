@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Aldeia de Almofrela</name>
+      <Point>
+        <coordinates>-8.057043662685828,41.17582831818488</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

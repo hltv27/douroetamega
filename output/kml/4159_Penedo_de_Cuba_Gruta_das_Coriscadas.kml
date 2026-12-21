@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Penedo de Cuba/Gruta das Coriscadas</name>
+      <Point>
+        <coordinates>-8.091758926274451,41.1819008492172</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

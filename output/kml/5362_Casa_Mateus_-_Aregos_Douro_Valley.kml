@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa Mateus - Aregos Douro Valley</name>
+      <Point>
+        <coordinates>-8.0095694794976,41.106198932165334</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

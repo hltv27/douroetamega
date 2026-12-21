@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Campo Arqueológico da Serra da Aboboreira</name>
+      <Point>
+        <coordinates>-8.035426760701284,41.19119956164699</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

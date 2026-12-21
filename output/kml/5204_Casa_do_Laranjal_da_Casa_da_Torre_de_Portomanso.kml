@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa do Laranjal da Casa da Torre de Portomanso</name>
+      <Point>
+        <coordinates>-8.082439635810374,41.096459511013414</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante PenaCurva</name>
+      <Point>
+        <coordinates>-8.05396556854248,41.12620900016575</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

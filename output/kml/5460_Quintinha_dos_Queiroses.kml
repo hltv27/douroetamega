@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Quintinha dos Queiroses</name>
+      <Point>
+        <coordinates>-8.195686199999955,41.19038949999999</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

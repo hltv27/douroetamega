@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa da Garagem da Casa da Torre de Portomanso</name>
+      <Point>
+        <coordinates>-8.081906596042472,41.09535440824886</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

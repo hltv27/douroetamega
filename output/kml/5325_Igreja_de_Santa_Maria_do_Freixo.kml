@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja de Santa Maria do Freixo</name>
+      <Point>
+        <coordinates>-8.147277000000031,41.1648386</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

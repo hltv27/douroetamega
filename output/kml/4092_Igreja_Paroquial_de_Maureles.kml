@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja Paroquial de Maureles</name>
+      <Point>
+        <coordinates>-8.19356381893158,41.18037093253036</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

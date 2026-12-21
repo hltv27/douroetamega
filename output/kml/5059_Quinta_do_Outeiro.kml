@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Quinta do Outeiro</name>
+      <Point>
+        <coordinates>-8.093380630016327,41.26867254218467</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

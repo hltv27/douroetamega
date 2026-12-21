@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante Catefica</name>
+      <Point>
+        <coordinates>-7.964546299999999,41.106537</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

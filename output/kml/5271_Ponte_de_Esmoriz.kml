@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Ponte de Esmoriz</name>
+      <Point>
+        <coordinates>-8.06316229999993,41.1128182</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Percurso Pedestre GPS de Baião a Ovil</name>
+      <Point>
+        <coordinates>-8.035514000000035,41.16177150000001</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

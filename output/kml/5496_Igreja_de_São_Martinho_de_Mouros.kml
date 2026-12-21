@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja de São Martinho de Mouros</name>
+      <Point>
+        <coordinates>-7.898320058476764,41.101961722522184</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

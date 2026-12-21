@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Auditório Municipal de Marco de Canaveses</name>
+      <Point>
+        <coordinates>-8.148714220171314,41.18574744530176</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

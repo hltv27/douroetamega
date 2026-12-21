@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa de Canedo</name>
+      <Point>
+        <coordinates>-7.962586730718613,41.44456507401899</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

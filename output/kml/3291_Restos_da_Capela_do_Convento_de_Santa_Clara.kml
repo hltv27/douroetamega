@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restos da Capela do Convento de Santa Clara</name>
+      <Point>
+        <coordinates>-8.07938142885132,41.2693917897026</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>CMR, Catering &amp; Eventos</name>
+      <Point>
+        <coordinates>-7.955209162605911,41.14704939084472</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

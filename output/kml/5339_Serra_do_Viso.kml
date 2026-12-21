@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Serra do Viso</name>
+      <Point>
+        <coordinates>-8.062798082828522,41.4118840091005</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Miradouro da Rua Cândido dos Reis</name>
+      <Point>
+        <coordinates>-8.080887798168305,41.268935312469644</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

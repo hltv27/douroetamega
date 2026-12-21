@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante Amaranto</name>
+      <Point>
+        <coordinates>-8.071954052179535,41.2676956619921</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

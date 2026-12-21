@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Hostel Des Arts</name>
+      <Point>
+        <coordinates>-8.080287186875012,41.268854974522974</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

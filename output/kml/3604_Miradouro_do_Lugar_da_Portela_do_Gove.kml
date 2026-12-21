@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Miradouro do Lugar da Portela do Gove</name>
+      <Point>
+        <coordinates>-8.036695307859418,41.12463744559238</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

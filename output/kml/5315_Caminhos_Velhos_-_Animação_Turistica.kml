@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Caminhos Velhos - Animação Turistica</name>
+      <Point>
+        <coordinates>-8.149151842142032,41.18568291699717</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

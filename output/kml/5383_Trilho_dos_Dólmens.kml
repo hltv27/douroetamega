@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Trilho dos Dólmens</name>
+      <Point>
+        <coordinates>-8.04815922316,41.1654838206</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

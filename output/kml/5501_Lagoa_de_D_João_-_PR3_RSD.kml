@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Lagoa de D. João - PR3 RSD</name>
+      <Point>
+        <coordinates>-7.922945299999999,41.03312100000001</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

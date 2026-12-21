@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Memorial da Alpendurada</name>
+      <Point>
+        <coordinates>-8.24721390000002,41.0888927</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

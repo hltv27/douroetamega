@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa da Quinta do Loureiro</name>
+      <Point>
+        <coordinates>-8.09068500995636,41.104936720908455</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

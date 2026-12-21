@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Miradouro da N. Sra. Do Castelinho</name>
+      <Point>
+        <coordinates>-8.181057,41.162882</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

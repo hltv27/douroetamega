@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Barragem do Torrão</name>
+      <Point>
+        <coordinates>-8.261384453193045,41.09634452934978</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

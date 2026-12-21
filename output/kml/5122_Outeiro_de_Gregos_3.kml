@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Outeiro de Gregos 3</name>
+      <Point>
+        <coordinates>-8.04149591933,41.1864553039</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

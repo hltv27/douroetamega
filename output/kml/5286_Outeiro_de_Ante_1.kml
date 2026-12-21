@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Outeiro de Ante 1</name>
+      <Point>
+        <coordinates>-8.03527272064423,41.19201723598753</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

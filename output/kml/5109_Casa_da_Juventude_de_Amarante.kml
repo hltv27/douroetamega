@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa da Juventude de Amarante</name>
+      <Point>
+        <coordinates>-8.079243600582572,41.26721635795666</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

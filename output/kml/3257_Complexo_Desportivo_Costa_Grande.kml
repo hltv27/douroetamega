@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Complexo Desportivo Costa Grande</name>
+      <Point>
+        <coordinates>-8.070213124801967,41.27368149638126</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

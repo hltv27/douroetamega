@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Bitetos</name>
+      <Point>
+        <coordinates>-8.258134761901829,41.07094517502214</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

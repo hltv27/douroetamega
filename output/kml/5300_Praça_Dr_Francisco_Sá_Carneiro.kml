@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Praça Dr. Francisco Sá Carneiro</name>
+      <Point>
+        <coordinates>-8.035012100000017,41.1635516</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

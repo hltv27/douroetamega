@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja de Freixo de Baixo / Igreja de Salvador</name>
+      <Point>
+        <coordinates>-8.122491309626753,41.299258928157755</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

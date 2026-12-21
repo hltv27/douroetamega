@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Monverde Wine Experience Hotel ****</name>
+      <Point>
+        <coordinates>-8.12041461467743,41.32152918653944</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

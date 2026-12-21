@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Jardim Dr. José Teixeira da Silva</name>
+      <Point>
+        <coordinates>-8.034841599999936,41.1616891</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

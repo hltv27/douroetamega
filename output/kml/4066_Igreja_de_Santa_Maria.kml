@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja de Santa Maria</name>
+      <Point>
+        <coordinates>-8.14535950000004,41.1885635</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

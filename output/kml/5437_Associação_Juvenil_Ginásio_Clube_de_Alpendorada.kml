@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Associação Juvenil Ginásio Clube de Alpendorada</name>
+      <Point>
+        <coordinates>-8.258323073387146,41.07090534013109</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

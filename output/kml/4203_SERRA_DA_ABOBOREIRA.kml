@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>SERRA DA ABOBOREIRA</name>
+      <Point>
+        <coordinates>-8.104209,41.208735</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

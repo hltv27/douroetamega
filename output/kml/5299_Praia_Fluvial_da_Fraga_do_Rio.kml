@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Praia Fluvial da Fraga do Rio</name>
+      <Point>
+        <coordinates>-8.024381142327911,41.16526985645652</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

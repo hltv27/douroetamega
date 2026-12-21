@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante Solar do Douro</name>
+      <Point>
+        <coordinates>-8.005781399999933,41.1131349</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

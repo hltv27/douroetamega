@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Cais de Aregos</name>
+      <Point>
+        <coordinates>-8.009861714502676,41.10610045708302</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

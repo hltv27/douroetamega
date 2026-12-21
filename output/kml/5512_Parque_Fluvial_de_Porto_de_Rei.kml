@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Parque Fluvial de Porto de Rei</name>
+      <Point>
+        <coordinates>-7.912488402238466,41.11823778432582</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

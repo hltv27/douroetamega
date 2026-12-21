@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa das Abegoarias</name>
+      <Point>
+        <coordinates>-8.0150088037783,41.3741163715919</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

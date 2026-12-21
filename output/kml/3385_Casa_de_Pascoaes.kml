@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa de Pascoaes</name>
+      <Point>
+        <coordinates>-8.071162087521316,41.28676724044201</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Centro Interpretativo da Cereja</name>
+      <Point>
+        <coordinates>-7.879827091736158,41.11313913589181</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

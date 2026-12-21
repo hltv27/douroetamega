@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Residencial Aldeia Nova</name>
+      <Point>
+        <coordinates>-8.023105665976573,41.46090282298086</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

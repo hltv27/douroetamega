@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Associação dos Amigos do Rio Ovelha</name>
+      <Point>
+        <coordinates>-8.113608603192006,41.20420532921534</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

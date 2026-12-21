@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa do Valado</name>
+      <Point>
+        <coordinates>-7.9447310635229424,41.113412668113725</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

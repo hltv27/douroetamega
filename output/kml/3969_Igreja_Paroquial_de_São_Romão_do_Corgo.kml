@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja Paroquial de São Romão do Corgo</name>
+      <Point>
+        <coordinates>-7.978548172793126,41.433884666823246</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

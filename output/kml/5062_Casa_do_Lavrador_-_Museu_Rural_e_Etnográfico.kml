@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa do Lavrador - Museu Rural e Etnográfico</name>
+      <Point>
+        <coordinates>-8.01604730052486,41.12468622442421</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

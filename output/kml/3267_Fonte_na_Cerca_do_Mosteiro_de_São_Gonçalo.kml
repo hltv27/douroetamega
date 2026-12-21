@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Fonte na Cerca do Mosteiro de São Gonçalo</name>
+      <Point>
+        <coordinates>-8.07590820548944,41.270400511152495</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

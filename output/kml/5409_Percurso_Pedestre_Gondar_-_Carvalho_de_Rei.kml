@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Percurso Pedestre Gondar - Carvalho de Rei</name>
+      <Point>
+        <coordinates>-8.036957681179047,41.24459486858949</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

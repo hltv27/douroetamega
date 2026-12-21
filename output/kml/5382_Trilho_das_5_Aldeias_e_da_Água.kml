@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Trilho das 5 Aldeias e da Água </name>
+      <Point>
+        <coordinates>-8.0185156,41.2245418</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

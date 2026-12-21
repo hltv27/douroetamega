@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Cidade Romana de Tongobriga</name>
+      <Point>
+        <coordinates>-8.147222000000056,41.161667</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

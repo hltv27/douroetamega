@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Mosteiro de Travanca</name>
+      <Point>
+        <coordinates>-8.19305492233184,41.277946707724716</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

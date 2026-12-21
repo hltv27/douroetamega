@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante o Cantinho</name>
+      <Point>
+        <coordinates>-8.000103272144315,41.38916534351551</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

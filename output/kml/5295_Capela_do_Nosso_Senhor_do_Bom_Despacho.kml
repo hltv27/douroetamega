@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Capela do Nosso Senhor do Bom Despacho</name>
+      <Point>
+        <coordinates>-8.056911899999932,41.1025155</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

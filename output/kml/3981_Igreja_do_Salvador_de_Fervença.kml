@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>	Igreja do Salvador de Fervença </name>
+      <Point>
+        <coordinates>-8.088468806445917,41.35758234234043</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

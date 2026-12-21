@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Quinta e Casa do Prado (Câmara Municipal)</name>
+      <Point>
+        <coordinates>-7.999042431875523,41.392718001352456</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Vivenda Marinho Wix</name>
+      <Point>
+        <coordinates>-8.12201600000003,41.194928</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

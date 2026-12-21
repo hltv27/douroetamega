@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Pelourinho de Canaveses / Pelourinho de S. Nicolau</name>
+      <Point>
+        <coordinates>-8.157419000000004,41.190303</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa de Andrães</name>
+      <Point>
+        <coordinates>-8.152513999999996,41.213458</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

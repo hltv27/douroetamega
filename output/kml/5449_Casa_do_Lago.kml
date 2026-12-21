@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa do Lago</name>
+      <Point>
+        <coordinates>-8.148984000000041,41.1413532</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

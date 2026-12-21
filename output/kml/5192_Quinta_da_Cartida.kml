@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Quinta da Cartida</name>
+      <Point>
+        <coordinates>-7.947739362716675,41.14919721216655</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

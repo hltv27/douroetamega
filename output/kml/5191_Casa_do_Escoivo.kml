@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa do Escoivo</name>
+      <Point>
+        <coordinates>-7.92712926864624,41.14193396947965</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

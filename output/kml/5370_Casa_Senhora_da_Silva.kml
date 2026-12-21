@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa Senhora da Silva</name>
+      <Point>
+        <coordinates>-8.248361349105835,41.07657509101692</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

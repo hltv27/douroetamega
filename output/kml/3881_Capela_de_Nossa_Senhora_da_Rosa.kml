@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Capela de Nossa Senhora da Rosa</name>
+      <Point>
+        <coordinates>-8.12733184405431,41.36190870477271</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

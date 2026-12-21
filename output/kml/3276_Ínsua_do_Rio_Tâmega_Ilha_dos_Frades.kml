@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Ínsua do Rio Tâmega / Ilha dos Frades</name>
+      <Point>
+        <coordinates>-8.086682,41.272436</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

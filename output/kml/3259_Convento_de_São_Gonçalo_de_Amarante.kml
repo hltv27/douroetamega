@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Convento de São Gonçalo de Amarante</name>
+      <Point>
+        <coordinates>-8.07874247431755,41.26906465593479</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

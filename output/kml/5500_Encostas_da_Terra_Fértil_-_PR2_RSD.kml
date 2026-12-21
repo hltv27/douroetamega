@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Encostas da Terra Fértil - PR2 RSD</name>
+      <Point>
+        <coordinates>-7.932364199999999,41.0650909</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

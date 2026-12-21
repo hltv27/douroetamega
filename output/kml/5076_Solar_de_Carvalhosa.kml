@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Solar de Carvalhosa</name>
+      <Point>
+        <coordinates>-8.16783,41.23116</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

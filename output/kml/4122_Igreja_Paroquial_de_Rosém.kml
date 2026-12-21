@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja Paroquial de Rosém</name>
+      <Point>
+        <coordinates>-8.181813061237335,41.149654672572275</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Parque Urbano do Freixieiro</name>
+      <Point>
+        <coordinates>-8.003304699999944,41.3901736</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

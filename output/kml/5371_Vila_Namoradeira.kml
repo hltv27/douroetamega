@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Vila Namoradeira</name>
+      <Point>
+        <coordinates>-8.16232681274414,41.09156144907082</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

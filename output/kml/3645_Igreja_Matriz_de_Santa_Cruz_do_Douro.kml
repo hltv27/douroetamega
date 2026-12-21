@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja Matriz de Santa Cruz do Douro</name>
+      <Point>
+        <coordinates>-8.00421193242073,41.11731405732665</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

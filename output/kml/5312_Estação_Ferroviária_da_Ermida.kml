@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Estação Ferroviária da Ermida</name>
+      <Point>
+        <coordinates>-7.950967300000002,41.1243601</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

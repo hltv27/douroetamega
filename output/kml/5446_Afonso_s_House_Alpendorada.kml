@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Afonso's House Alpendorada</name>
+      <Point>
+        <coordinates>-8.253121700000065,41.0825873</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

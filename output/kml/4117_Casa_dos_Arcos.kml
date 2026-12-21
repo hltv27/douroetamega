@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa dos Arcos</name>
+      <Point>
+        <coordinates>-8.139227130302402,41.17834643839555</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

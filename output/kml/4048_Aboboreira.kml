@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Aboboreira</name>
+      <Point>
+        <coordinates>-8.057812169529484,41.19756995653387</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

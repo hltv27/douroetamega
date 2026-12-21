@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Rota das Lojas de RUA com História</name>
+      <Point>
+        <coordinates>-8.074532789418413,41.26806669203235</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

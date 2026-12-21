@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante Tentação do Douro</name>
+      <Point>
+        <coordinates>-7.9497806,41.1138036</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

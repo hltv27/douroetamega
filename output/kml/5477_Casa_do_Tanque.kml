@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa do Tanque</name>
+      <Point>
+        <coordinates>-8.02271175904707,41.34006515185449</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

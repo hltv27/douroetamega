@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Museu de Arte Moderna Amadeo de Souza-Cardoso</name>
+      <Point>
+        <coordinates>-8.078348376590725,41.26959448564938</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

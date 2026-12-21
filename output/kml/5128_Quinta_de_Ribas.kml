@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Quinta de Ribas</name>
+      <Point>
+        <coordinates>-8.036338440822647,41.288058283043014</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

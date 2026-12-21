@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Paço de Dona Loba</name>
+      <Point>
+        <coordinates>-8.045340917752583,41.248967329400095</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

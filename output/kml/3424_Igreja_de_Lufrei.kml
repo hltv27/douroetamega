@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja de Lufrei</name>
+      <Point>
+        <coordinates>-8.054608160781413,41.273588505764394</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

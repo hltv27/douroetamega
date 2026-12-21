@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Piscinas Municipais de Amarante</name>
+      <Point>
+        <coordinates>-8.08135029999994,41.2667175</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

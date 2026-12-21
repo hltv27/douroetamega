@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Quinta do Prado</name>
+      <Point>
+        <coordinates>-8.08112759638152,41.216417422306606</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

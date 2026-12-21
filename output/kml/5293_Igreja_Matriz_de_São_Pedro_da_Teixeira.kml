@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Igreja Matriz de São Pedro da Teixeira</name>
+      <Point>
+        <coordinates>-7.924142800000027,41.192116</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

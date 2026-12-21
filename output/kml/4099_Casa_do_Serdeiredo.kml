@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Casa do Serdeiredo</name>
+      <Point>
+        <coordinates>-8.148215825550551,41.09813755580539</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

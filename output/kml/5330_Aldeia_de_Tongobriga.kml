@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Aldeia de Tongobriga</name>
+      <Point>
+        <coordinates>-8.146870630619105,41.164623615377835</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

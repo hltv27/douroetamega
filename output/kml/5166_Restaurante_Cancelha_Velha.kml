@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante Cancelha Velha</name>
+      <Point>
+        <coordinates>-8.149297,41.184970</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>A Ver do Douro</name>
+      <Point>
+        <coordinates>-8.117998599999964,41.0987805</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

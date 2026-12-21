@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Dólmen de Chã de Parada I</name>
+      <Point>
+        <coordinates>-8.00756579197,41.2034369171</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

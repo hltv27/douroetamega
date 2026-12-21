@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante da Alzira</name>
+      <Point>
+        <coordinates>-8.002165435761185,41.39607357060641</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

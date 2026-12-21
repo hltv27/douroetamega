@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Campismo</name>
+      <Point>
+        <coordinates>-8.074113494317771,41.27250638721649</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

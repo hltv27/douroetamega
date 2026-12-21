@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Piscinas Municipais Cobertas</name>
+      <Point>
+        <coordinates>-7.962413799999999,41.1070416</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

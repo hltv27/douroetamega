@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Restaurante O Grilo</name>
+      <Point>
+        <coordinates>-7.996891,41.393113</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
